@@ -1,23 +1,24 @@
 # Smart Lock System using ESP32
 
-A lock controlled from a mobile app over Bluetooth, with timer-based automatic unlocking.
+A solenoid lock controlled wirelessly from a mobile app.
 
-## Features
-- Lock and unlock from the app
-- Automatic unlocking after a selected time
-- Hardware and app integration
+## Hardware
+![Circuit setup](circuit.jfif)
 
-## Components
 - ESP32
 - HC-05 Bluetooth module
 - Relay module
 - Solenoid lock
 
-## How it works
-Mobile app → HC-05 → ESP32 → relay → solenoid lock
+## App
+<img src="app.jfif" alt="Smart Lock app" width="300">
+
+- Lock and unlock buttons
+- Timed lock that unlocks automatically
+- Lock status, response time and access log
 
 ## My role
-Building the circuit 
+Building the circuit
 
 ## Team
 - Lekhana M N
